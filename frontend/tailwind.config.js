@@ -1,0 +1,73 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "primary-fixed": "#dbeafe",
+        "on-secondary-container": "#94a3b8",
+        "surface-container-highest": "#334155",
+        "surface-variant": "#334155",
+        "on-primary-container": "#ffffff",
+        "surface-container-lowest": "#020617",
+        "secondary-fixed-dim": "#cbd5e1",
+        "outline": "#64748b",
+        "primary": "#3b82f6",
+        "on-surface": "#f8fafc",
+        "on-background": "#f8fafc",
+        "surface-container-high": "#1e293b",
+        "secondary-container": "#475569",
+        "primary-container": "#1d4ed8",
+        "primary-fixed-dim": "#bfdbfe",
+        "surface-dim": "#0f172a",
+        "on-primary": "#ffffff",
+        "secondary-fixed": "#f1f5f9",
+        "surface-tint": "#60a5fa",
+        "inverse-on-surface": "#0f172a",
+        "on-tertiary": "#ffffff",
+        "error-container": "#991b1b",
+        "outline-variant": "#475569",
+        "tertiary-fixed-dim": "#e2e8f0",
+        "secondary": "#94a3b8",
+        "on-surface-variant": "#cbd5e1",
+        "background": "#0f172a",
+        "on-secondary-fixed-variant": "#334155",
+        "tertiary-fixed": "#f8fafc",
+        "on-primary-fixed": "#1e3a8a",
+        "on-tertiary-fixed-variant": "#334155",
+        "surface": "#0f172a",
+        "tertiary-container": "#64748b",
+        "inverse-surface": "#f1f5f9",
+        "error": "#fca5a5",
+        "surface-bright": "#1e293b",
+        "on-error": "#450a0a",
+        "tertiary": "#cbd5e1",
+        "on-tertiary-container": "#0f172a",
+        "surface-container": "#0f172a",
+        "on-secondary-fixed": "#0f172a",
+        "surface-container-low": "#020617",
+        "inverse-primary": "#1d4ed8",
+        "on-tertiary-fixed": "#0f172a",
+        "on-secondary": "#ffffff",
+        "on-error-container": "#fecaca",
+        "on-primary-fixed-variant": "#1e40af"
+      },
+      borderRadius: {
+        DEFAULT: "0.25rem",
+        lg: "0.5rem",
+        xl: "0.75rem",
+        full: "9999px"
+      },
+      fontFamily: {
+        headline: ["Manrope", "sans-serif"],
+        body: ["Inter", "sans-serif"],
+        label: ["Inter", "sans-serif"]
+      }
+    },
+  },
+  plugins: [],
+}
